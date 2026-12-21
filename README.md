@@ -1,8 +1,8 @@
 # Project-AI
 
-Две версии учебного проекта **NeoBank** (C#, .NET 10, предмет AI Core):
+Учебный проект **NeoBank** (C#, .NET 10, предмет AI Core) в двух вариантах — каждый в своей ветке:
 
-- [`16_NeoBank_CSharp/`](16_NeoBank_CSharp/) - консольное меню (`NeoBank.Cli`).
-- [`17_NeoBank/`](17_NeoBank/) - графическое меню WinForms (`NeoBank.WinForms`).
+- ветка [`16-console`](../../tree/16-console) — консольное меню (`NeoBank.Cli`), исходная папка `16_NeoBank_CSharp`.
+- ветка [`17-winforms`](../../tree/17-winforms) — графическое меню WinForms (`NeoBank.WinForms`), исходная папка `17_NeoBank`.
 
-Обе версии: `NeoBank.Core` (бизнес-логика, JSON-хранилище, PBKDF2) и 28 xUnit-тестов. Запуск и команды - в README каждой папки.
+`main` — только этот индекс. Обе ветки самодостаточны: в корне лежат `NeoBank.slnx`, README с командами запуска, `NeoBank.Core` (бизнес-логика, JSON-хранилище, PBKDF2) и 28 xUnit-тестов. Разница только в интерфейсе.
