@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/NeoBank.Cli/NeoBank.Cli.csproj" />
+    <Project Path="src/NeoBank.Core/NeoBank.Core.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/NeoBank.Core.Tests/NeoBank.Core.Tests.csproj" />
+  </Folder>
+</Solution>
